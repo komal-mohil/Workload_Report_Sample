@@ -16,3 +16,8 @@ A sample reports developed from Service Engine (SE).
      Report Source : WarehouseDB.dbo.FactTransfereeSurvey = udv_transferee_survey_view_34 (Service Engine)
 
 - **[View Survey by Supplier Report](SurveyBySupplier.html)**
+
+
+#### 3. Open Receivables Report
+ 
+- **[View Open Receivables Report](OpenReceivables.html)**
